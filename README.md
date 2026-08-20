@@ -61,30 +61,3 @@ AWS
 ├── RDS
 ├── IAM
 └── Cloud Infrastructure
-
----
-
-## 🏆 Certifications
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/AWS-Certified%20DevOps%20Engineer-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/AWS-Certified%20Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-
-</p>
-
-<p align="center">
-
-☁️ <strong>AWS Certified DevOps Engineer</strong>
-&nbsp;&nbsp;&nbsp;&nbsp;
-🏗️ <strong>AWS Certified Solutions Architect – Associate</strong>
-
-</p>
-
----
-
-Infrastructure as Code
-├── Terraform
-├── Terragrunt
-└── CloudFormation

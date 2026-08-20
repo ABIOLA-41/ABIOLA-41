@@ -1,53 +1,68 @@
-# Hi, I'm Abiola Olubiyi
+<!-- Animated Header -->
 
-### DevOps Engineer | AWS | Kubernetes | Terraform | CI/CD
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Abiola%20Olubiyi&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
+</p>
 
-DevOps Engineer with 7+ years of experience building, automating, and supporting cloud infrastructure and production environments.
+<!-- Typing Animation -->
+
+<p align="center">
+  <a href="https://github.com/ABIOLA-41">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=DevOps+Engineer;AWS+%7C+Kubernetes+%7C+Terraform;CI%2FCD+%7C+Cloud+Automation;Building+Reliable+Cloud+Infrastructure" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/abiola-olubiyi-395187169/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=ABIOLA-41&style=for-the-badge&color=blue" />
+</p>
+
+---
+
+## 👋 About Me
+
+DevOps Engineer with **7+ years of experience** building, automating, and supporting cloud infrastructure and production environments.
 
 I enjoy solving infrastructure problems, automating repetitive processes, improving deployment workflows, and building reliable and scalable systems.
 
-## What I Work With
+My focus areas include:
 
-- AWS: EKS, EC2, S3, RDS, IAM
-- Infrastructure as Code: Terraform, Terragrunt, CloudFormation
-- Containers: Docker, Kubernetes, Amazon EKS, ECS
-- CI/CD: Jenkins, GitHub Actions, GitLab, AWS CodePipeline
-- Monitoring: Prometheus, Grafana, Datadog, ELK
-- Automation: Python, Bash, Groovy
-- Security: IAM, Least Privilege, Secure Infrastructure
-- Disaster Recovery: AWS Replication and Automated Recovery
+☁️ Cloud Infrastructure  
+🏗️ Infrastructure as Code  
+☸️ Kubernetes & Containers  
+🔄 CI/CD Automation  
+📊 Monitoring & Observability  
+🔐 Cloud Security  
+♻️ Disaster Recovery  
 
-## Featured Projects
+---
 
-### AWS Infrastructure with Terraform
+## 🛠️ Technology Stack
 
-Infrastructure as Code project demonstrating reusable Terraform modules and automated AWS infrastructure provisioning.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,azure,kubernetes,docker,terraform,jenkins,githubactions,gitlab,prometheus,grafana,python,bash" />
+</p>
 
-### Kubernetes Production Deployment
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ansible,git,linux,postgres,mysql" />
+</p>
 
-Containerized application deployment using Docker and Kubernetes with monitoring, scalability, and health checks.
+---
 
-### CI/CD Automation
+## ☁️ Cloud & Infrastructure
 
-End to end CI/CD pipeline using GitHub Actions and Jenkins for automated build, testing, and deployment workflows.
+```text
+AWS
+├── EKS
+├── EC2
+├── S3
+├── RDS
+├── IAM
+└── Cloud Infrastructure
 
-### Prometheus & Grafana Monitoring
-
-Monitoring solution demonstrating metrics collection, dashboards, alerting, and infrastructure visibility.
-
-### AWS Disaster Recovery
-
-Automated AWS replication and recovery workflow using Jenkins and infrastructure automation.
-
-## Certifications
-
-- AWS Certified DevOps Engineer
-- AWS Certified Solutions Architect – Associate
-
-## Currently Exploring
-
-Cloud automation, Kubernetes, DevSecOps, observability, AI assisted DevOps, and cloud cost optimization.
-
-## Connect With Me
-
-[LinkedIn](https://www.linkedin.com/in/abiola-olubiyi-395187169/)
+Infrastructure as Code
+├── Terraform
+├── Terragrunt
+└── CloudFormation
